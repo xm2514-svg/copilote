@@ -47,7 +47,7 @@ a{color:#7aa7ff}
 
 <div class="seg">
   <button id="bA" class="on">ALLER 29/07</button>
-  <button id="bR">RETOUR 30/07</button>
+  <button id="bR">RETOUR 22h00</button>
 </div>
 
 <button class="act" id="go">Activer le GPS</button>
@@ -106,12 +106,12 @@ const ALLER=[
  {n:"5",name:"La Palme Ouest – DÉCISION N116",w:"22,8 km avant la sortie 41",lo:2.9683,la:42.9501,km:928.0,arr:"07h49",dpt:"08h01",dm:12,k:"dec"},
  {n:"⚑",name:"OSSÉJA",w:"arrivée prévue 09h53",lo:1.980758,la:42.415214,km:1059,arr:"09h53",dpt:"",dm:0,k:""}];
 const RETOUR=[
- {n:"1",name:"La Palme Est",w:"A9, avant Narbonne (11)",lo:2.9722,la:42.9505,km:131.7,arr:"21h53",dpt:"22h13",dm:20,k:""},
- {n:"2",name:"Tavel-Sud",w:"A9, avant Orange (30)",lo:4.7014,la:44.0006,km:331.3,arr:"00h11",dpt:"00h31",dm:20,k:""},
- {n:"3",name:"Sérézin-du-Rhône",w:"A7, avant Lyon (69)",lo:4.8196,la:45.6316,km:531.1,arr:"02h31",dpt:"02h51",dm:20,k:""},
- {n:"4",name:"PLEIN – sortie A6 n°24 Beaune",w:"Esso Beaune Sud 3,1 km / Total 3,6 km",lo:4.8548,la:46.9990,km:694.9,arr:"04h39",dpt:"05h04",dm:25,k:"fuel"},
- {n:"5",name:"Sandaucourt – Les Rappes",w:"A31, Vosges (88)",lo:5.8627,la:48.2683,km:879.7,arr:"06h50",dpt:"07h10",dm:20,k:""},
- {n:"⚑",name:"STIRING-WENDEL",w:"arrivée prévue 09h10",lo:6.921728,la:49.194186,km:1060,arr:"09h10",dpt:"",dm:0,k:""}];
+ {n:"1",name:"La Palme Est",w:"A9 - avant Narbonne (11)",lo:2.9722,la:42.9505,km:132,arr:"23h53",dpt:"00h13",dm:20,k:""},
+ {n:"2",name:"PLEIN – sortie A7 n°19 Bollène",w:"TotalEnergies 400 m / Total 700 m – DKV OK",lo:4.7483,la:44.2885,km:370,arr:"02h33",dpt:"02h58",dm:25,k:"fuel"},
+ {n:"3",name:"Serezin-du-Rhone",w:"A7 - avant Lyon (69)",lo:4.8196,la:45.6316,km:531,arr:"04h36",dpt:"04h56",dm:20,k:""},
+ {n:"4",name:"PLEIN – sortie A6 n°24 Beaune",w:"Esso 3,1 km / Total 3,6 km – 24h/24",lo:4.8548,la:46.999,km:695,arr:"06h44",dpt:"07h09",dm:25,k:"fuel"},
+ {n:"5",name:"Lorraine Sandaucourt - Les Rappes",w:"A31 - Vosges (88)",lo:5.8627,la:48.2683,km:880,arr:"08h55",dpt:"09h15",dm:20,k:""},
+ {n:"⚑",name:"STIRING-WENDEL",w:"arrivée prévue 11h15",lo:6.921728,la:49.194186,km:1060,arr:"11h15",dpt:"",dm:0,k:""}];
 
 let plan=ALLER, watch=null, pos=null, spdKmh=0, resting=false, myKm=null;
 let driveStart=Date.now(), alerted={}, lastAlert2h=0, wake=null;
